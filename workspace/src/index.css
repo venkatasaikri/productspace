@@ -1,0 +1,44 @@
+:root {
+  --primary-blue: #2563eb;
+  --danger-red: #dc2626;
+  --success-green: #16a34a;
+  --bg-slate: #f8fafc;
+}
+
+body { margin: 0; font-family: 'Segoe UI', sans-serif; background-color: var(--bg-slate); color: #1e293b; }
+
+.container { max-width: 900px; margin: 50px auto; padding: 0 20px; }
+
+
+.glass-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+  border: 1px solid #ffffff;
+}
+
+
+.input-field {
+  width: 100%; padding: 14px; margin-bottom: 15px; border-radius: 10px;
+  border: 1.5px solid #e2e8f0; font-size: 14px; box-sizing: border-box;
+}
+
+
+.btn {
+  width: 100%; padding: 15px; border-radius: 10px; border: none;
+  color: white; font-weight: 800; cursor: pointer; text-transform: uppercase;
+}
+.btn-blue { background: var(--primary-blue); }
+.btn-red { background: var(--danger-red); }
+
+
+.grid-7 { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; margin: 20px 0; }
+.day-box { background: #f1f5f9; padding: 10px; border-radius: 12px; text-align: center; border: 2px solid transparent; }
+.violation { background: #fef2f2; border-color: var(--danger-red); }
+.violation input { color: var(--danger-red); font-weight: bold; }
+
+
+table { width: 100%; border-collapse: collapse; background: white; border-radius: 16px; overflow: hidden; }
+th { text-align: left; padding: 15px; background: #f8fafc; font-size: 11px; color: #64748b; text-transform: uppercase; }
+td { padding: 15px; border-bottom: 1px solid #f1f5f9; }
